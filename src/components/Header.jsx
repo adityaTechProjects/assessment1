@@ -17,7 +17,7 @@ const Header = () => {
   return (
     <header className={`header ${isScrolled ? 'glass' : ''}`}>
       <div className="container header-content">
-        <a href="#" className="logo">
+        <a href="/" className="logo">
           <div className="logo-icon">
             <Code2 size={24} />
           </div>
